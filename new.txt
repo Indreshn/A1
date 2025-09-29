@@ -1,4 +1,3 @@
-
-hwllo world
-:wq
+Hello world 
+today date is 29/9/2025
 
